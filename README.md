@@ -19,13 +19,13 @@ It uses an in-memory mock scenegraph, but is designed to be extended to **Vulkan
 
 ## Features (PoC)
 
-✔ Expose a `/nodes/` directory with one folder per node
-✔ Every node exposes simple attributes as files (`name`, `type`, etc.)
-✔ Nodes can be modified with `echo`
-✔ Create new nodes using `mkdir /nodes/<id>`
-✔ Fully interactive read/write via standard Unix tools
-✔ macOS support via macFUSE
-✔ C++17 and FUSE API (compatible with Linux with minimal changes)
+* Expose a `/nodes/` directory with one folder per node
+* Every node exposes simple attributes as files (`name`, `type`, etc.)
+* Nodes can be modified with `echo`
+* Create new nodes using `mkdir /nodes/<id>`
+* Fully interactive read/write via standard Unix tools
+* macOS support via macFUSE
+* C++17 and FUSE API (compatible with Linux with minimal changes)
 
 Upcoming ideas:
 
